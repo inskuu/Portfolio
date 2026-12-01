@@ -51,19 +51,7 @@ body {
   }
 
 /* sarakkeet */
-.vasensarake {   
-    float: left;
-    width: 69%;
-    padding-left: 30px;
-  }
-  .oikeasarake {
-    float: left;
-    width: 30%;
-    background-color: whitesmoke ;
-    padding: 10px;
-    padding-right: 20px;
-  }
-  .oikeakolumni {
+  .vasenkolumni {
   float: left;
   width: 30%;
   padding-left: 30px;
@@ -73,18 +61,39 @@ body {
   width: 39%;
   padding-left: 30px;
 }
-.column3 {
+.oikeakolumni {
   float: left;
   width: 30%;
   padding-left: 30px;
-  padding-right: 20px;
+  padding-right: 10px;
+}
+.projektisivu {
+    width: 80%;
+    margin: auto;
+}
+  .vasenkolumni2 {
+  float: left;
+  width: 70%;
+  padding-left: 30px;
+}
+.oikeakolumni2 {
+  float: left;
+  width: 29%;
+  padding-left: 30px;
+  padding-right: 10px;
 }
   @media screen and (max-width:1000px) {
-  .vasensarake, .column12, .oikeasarake, .column3 {
+  .vasenkolumni, .keskikolumni, .oikeakolumni {
     width: 100%;
     padding: 0;
   }
-}
+  }
+    @media screen and (max-width:1000px) {
+  .vasenkolumni2, .keskikolumni2, .oikeakolumni2 {
+    width: 100%;
+    padding: 0;
+  }
+  }
   .rivi::after {
     content: "";
     display: table;
@@ -144,15 +153,7 @@ body {
 
 .responsive-nav .nav-list li a:hover {
     background-color: #d9c6ff;
-    
     border-radius: 5px;
-}
-li a, .drop {
-  display: inline-block;
-  color: white;
-  text-align: center;
-  padding: 14px 16px;
-  text-decoration: none;
 }
 
 li a:hover, .dropdown:hover .drop {
@@ -235,7 +236,6 @@ li.dropdown {
     border-radius: 20px;
     
   }
-
   
   /* Footer */
   footer {
@@ -252,18 +252,39 @@ li.dropdown {
     font-family: 'Sigmar One';
   }
   
-  /* responsiivisuus */
-  .kuva {
+  /* kuvat */
+  .omakuva {
     max-width: 100%;
     box-shadow: 0 8px 20px rgba(0,0,0,0.15);
     border-radius: 50%;
     height: auto;
     width: auto;
   }
+  .kuva {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    border-radius: 5px;
+    height: auto;
+    width: auto;
+  }
+.carousel-image{
+    width: 67%;
+    height: auto;
+    display: block;
+    margin: 30px auto;
+}
 
-/* ekan muotoilu */
-#blogi:hover {
-  filter:grayscale(100%)
+.carousel-inner {
+    text-align: center;
+}
+.galleria {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
 }
 
 /* taulukko */
@@ -291,7 +312,7 @@ border-collapse: separate;
     padding: 6px 12px;
     margin: 4px;
     border-radius: 20px;
-    background: linear-gradient(#f8c8e6, #bdeeff);
+    background: linear-gradient(#f8c8e6, #c9d7ff);
     font-weight: bold;
     font-size: 0.9rem;
 }
@@ -300,7 +321,21 @@ border-collapse: separate;
     padding: 6px 12px;
     margin: 4px;
     border-radius: 20px;
-    background: linear-gradient(#f8c8e6, #d9c6ff);
+    background: linear-gradient(#d9c6ff, #f8c8e6);
     font-weight: bold;
     font-size: 0.9rem;
+}
+.btn-icon {
+    border: none;
+    background: #d9c6ff;
+    color: #1f2937;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.btn-icon:hover {
+    background: #bdeeff;
 }
